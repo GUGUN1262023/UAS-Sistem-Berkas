@@ -1,0 +1,191 @@
+/* =====================================
+   HALAMAN UPLOAD
+===================================== */
+
+.upload-container {
+  max-width: 800px;
+}
+
+.upload-title {
+  margin-bottom: 25px;
+}
+
+.upload-title h1 {
+  color: #2c3e50;
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.upload-title p {
+  color: #6c757d;
+  font-size: 15px;
+}
+
+/* ================================ */
+
+.form-card {
+  background: #ffffff;
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e9ecef;
+}
+
+/* ================================ */
+
+.form-group {
+  margin-bottom: 25px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  color: #495057;
+  margin-bottom: 10px;
+}
+
+/* ================================ */
+
+.form-group input[type="file"] {
+  width: 100%;
+  padding: 14px;
+
+  border: 2px dashed #0d6efd;
+
+  border-radius: 10px;
+
+  background: #f8fbff;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.form-group input[type="file"]:hover {
+  background: #eef6ff;
+
+  border-color: #0b5ed7;
+}
+
+/* ================================ */
+
+.button-group {
+  display: flex;
+
+  gap: 10px;
+
+  margin-top: 20px;
+}
+
+/* ================================ */
+
+.btn {
+  background: #0d6efd;
+
+  color: #fff;
+
+  padding: 12px 20px;
+
+  border: none;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+
+  font-size: 15px;
+
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #0b5ed7;
+}
+
+/* ================================ */
+
+.btn-batal {
+  background: #6c757d;
+
+  color: white;
+
+  padding: 12px 20px;
+
+  border-radius: 8px;
+
+  text-decoration: none;
+
+  transition: 0.3s;
+}
+
+.btn-batal:hover {
+  background: #5c636a;
+}
+
+/* ================================ */
+
+.info-box {
+  margin-top: 25px;
+
+  background: #e7f1ff;
+
+  border-left: 5px solid #0d6efd;
+
+  padding: 15px 20px;
+
+  border-radius: 8px;
+}
+
+.info-box h4 {
+  margin-bottom: 8px;
+
+  color: #0d6efd;
+}
+
+.info-box p {
+  color: #555;
+
+  line-height: 1.6;
+}
+/* =====================================
+   PAGE TITLE
+===================================== */
+
+.page-title {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  margin-bottom: 25px;
+
+  gap: 20px;
+}
+
+.upload-container {
+  max-width: 850px;
+}
+
+.info-box ul {
+  margin-top: 15px;
+
+  padding-left: 20px;
+}
+
+.info-box ul li {
+  margin-bottom: 10px;
+
+  color: #555;
+
+  line-height: 1.6;
+}
+
+.button-group {
+  display: flex;
+
+  gap: 12px;
+
+  margin-top: 25px;
+
+  flex-wrap: wrap;
+}

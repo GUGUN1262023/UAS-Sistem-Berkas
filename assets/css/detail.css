@@ -1,0 +1,142 @@
+/* ==========================================
+   PAGE TITLE
+========================================== */
+
+.page-title {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  margin-bottom: 25px;
+}
+
+/* ==========================================
+   WRAPPER
+========================================== */
+
+.detail-wrapper {
+  display: grid;
+
+  grid-template-columns: 320px 1fr;
+
+  gap: 30px;
+
+  align-items: flex-start;
+}
+
+/* ==========================================
+   CARD
+========================================== */
+
+.preview-card,
+.info-card {
+  background: #fff;
+
+  border-radius: 12px;
+
+  padding: 25px;
+
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* ==========================================
+   PREVIEW
+========================================== */
+
+.preview-card img {
+  width: 100%;
+
+  border-radius: 10px;
+}
+
+.preview-icon {
+  font-size: 80px;
+
+  text-align: center;
+
+  margin: 40px 0;
+}
+
+/* ==========================================
+   INFO
+========================================== */
+
+.info-card h2 {
+  margin-bottom: 20px;
+
+  color: #0d6efd;
+}
+
+.info-item {
+  display: flex;
+
+  justify-content: space-between;
+
+  padding: 12px 0;
+
+  border-bottom: 1px solid #eee;
+}
+
+.info-title {
+  font-weight: bold;
+
+  color: #444;
+}
+
+.info-value {
+  color: #666;
+
+  text-align: right;
+}
+
+/* ==========================================
+   STATUS
+========================================== */
+
+.status {
+  padding: 5px 14px;
+
+  border-radius: 20px;
+
+  color: #fff;
+
+  font-size: 13px;
+}
+
+.status-green {
+  background: #16a34a;
+}
+
+.status-yellow {
+  background: #f59e0b;
+}
+
+.status-red {
+  background: #ef4444;
+}
+
+/* ==========================================
+   ACTION
+========================================== */
+
+.action {
+  display: flex;
+
+  gap: 12px;
+
+  flex-wrap: wrap;
+
+  margin-top: 30px;
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width: 900px) {
+  .detail-wrapper {
+    grid-template-columns: 1fr;
+  }
+}
